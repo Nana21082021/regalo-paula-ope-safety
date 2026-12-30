@@ -1,0 +1,22 @@
+TARJETA DE REGALO OPE SAFETY – PAULA
+
+Archivo principal: index.html
+
+La tarjeta es autónoma: el logo y la melodía están incrustados en el HTML.
+El botón revela el regalo y solicita reproducir la música con el mismo toque.
+
+IMPORTANTE SOBRE EL AUDIO EN CELULARES:
+Los navegadores móviles (incluido el navegador que abre enlaces desde WhatsApp)
+normalmente bloquean la reproducción automática con sonido. Por eso la melodía
+comienza cuando Paula toca “Abrir mi regalo”. Si el navegador lo bloquea, puede
+pulsar el control de reproducción que aparece debajo.
+
+PUBLICAR EN GITHUB PAGES:
+1. Entra a GitHub y crea un repositorio nuevo (por ejemplo: regalo-paula).
+2. Sube este archivo y déjalo con el nombre index.html en la raíz del repositorio.
+3. En Settings > Pages, selecciona “Deploy from a branch”, la rama main y /(root).
+4. Guarda. GitHub mostrará la dirección pública del sitio.
+5. Copia esa dirección y envíala por WhatsApp a Paula.
+
+No se ha publicado todavía: para obtener un enlace público hace falta subirlo a una
+cuenta de alojamiento (por ejemplo GitHub Pages).
